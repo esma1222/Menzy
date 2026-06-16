@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Menzy sh.p.k — Industrial Automation, SCADA & PLC Engineering</title>
+<meta name="description" content="Menzy sh.p.k designs, implements and maintains advanced industrial automation — SCADA systems, PLC programming, industrial networks and protection relay integration — built to international standards.">
+<link rel="stylesheet" href="assets/styles.css">
+<link rel="stylesheet" href="assets/pages.css">
+</head>
+<body>
+
+<!-- ============================ HEADER ============================ -->
+<header class="site-header" data-screen-label="Header">
+  <div class="container site-header__inner">
+    <a href="index.html" class="brand" aria-label="Menzy home">
+      <svg viewBox="0 0 32 32" class="brand__mark" fill="none" aria-hidden="true">
+        <path d="M3 10V3h7M29 10V3h-7M3 22v7h7M29 22v7h-7" stroke="#fff" stroke-width="2" stroke-linecap="square"/>
+        <circle cx="16" cy="16" r="3.4" fill="#E5642A"/>
+        <path d="M16 6.5v3M16 22.5v3M6.5 16h3M22.5 16h3" stroke="#E5642A" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+      <span class="brand__name">MENZY<sup>SH.P.K</sup></span>
+    </a>
+    <nav class="nav" aria-label="Primary">
+      <a href="index.html" class="active">Home</a>
+      <a href="services.html">Services</a>
+      <a href="projects.html">Projects</a>
+      <a href="about.html">About</a>
+      <a href="careers.html">Careers</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <a href="contact.html" class="btn btn--primary">Request a Quote
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+      <button class="menu-toggle" aria-label="Open menu"><span></span></button>
+    </div>
+  </div>
+</header>
+
+<nav class="mobile-nav" aria-label="Mobile">
+  <a href="index.html"><span>01</span> Home</a>
+  <a href="services.html"><span>02</span> Services</a>
+  <a href="projects.html"><span>03</span> Projects</a>
+  <a href="about.html"><span>04</span> About</a>
+  <a href="careers.html"><span>05</span> Careers</a>
+  <a href="contact.html"><span>06</span> Contact</a>
+</nav>
+
+<main>
+<!-- ============================ HERO ============================ -->
+<section class="hero dark bp-grid" data-screen-label="Hero">
+  <div class="hero__glow"></div>
+  <div class="container hero__inner">
+    <div class="hero__copy">
+      <span class="eyebrow reveal">Industrial Automation Engineering</span>
+      <h1 class="display reveal" data-d="1">Control systems<br>that never<br><span class="hl">go dark.</span></h1>
+      <p class="lead reveal" data-d="2">Menzy sh.p.k designs, implements and maintains advanced automation — SCADA, PLC, industrial networks and protection-relay integration — engineered for reliability, efficiency and full compliance with international standards.</p>
+      <div class="hero__cta reveal" data-d="3">
+        <a href="services.html" class="btn btn--primary">Explore Capabilities
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a href="contact.html" class="btn btn--ghost">Talk to an engineer</a>
+      </div>
+      <div class="hero__meta reveal" data-d="4">
+        <div class="footer-status"><span class="status-dot"></span> Systems monitored 24 / 7</div>
+        <span class="mono" style="color:var(--steel-500)">IEC 61131 · IEC 61850 · ISO 9001</span>
+      </div>
+    </div>
+
+    <!-- Animated SCADA node schematic -->
+    <div class="hero__schematic reveal" data-d="2" aria-hidden="true">
+      <svg viewBox="0 0 420 460" fill="none">
+        <!-- links -->
+        <g stroke="#E5642A" stroke-width="1.5" opacity="0.85">
+          <path data-draw="200" d="M210 60 V150"/>
+          <path data-draw="400" d="M210 150 L90 250"/>
+          <path data-draw="500" d="M210 150 L330 250"/>
+          <path data-draw="650" d="M90 250 V360"/>
+          <path data-draw="750" d="M330 250 V360"/>
+          <path data-draw="850" d="M90 360 L210 410"/>
+          <path data-draw="950" d="M330 360 L210 410"/>
+          <path data-draw="600" d="M210 150 H210" />
+        </g>
+        <!-- faint link grid -->
+        <g stroke="#283039" stroke-width="1">
+          <path data-draw="300" d="M90 250 H330"/>
+          <path data-draw="700" d="M90 360 H330"/>
+        </g>
+        <!-- nodes -->
+        <g class="sch-nodes">
+          <g class="node"><rect x="178" y="30" width="64" height="44" rx="4" fill="#11161F" stroke="#E5642A" stroke-width="1.5"/><text x="210" y="57" text-anchor="middle">SCADA</text></g>
+          <g class="node"><rect x="180" y="128" width="60" height="44" rx="4" fill="#11161F" stroke="#3A4654" stroke-width="1.5"/><text x="210" y="155" text-anchor="middle">HMI</text></g>
+          <g class="node n-pulse"><circle cx="90" cy="250" r="26" fill="#11161F" stroke="#E5642A" stroke-width="1.5"/><text x="90" y="255" text-anchor="middle">PLC</text></g>
+          <g class="node n-pulse" style="animation-delay:.8s"><circle cx="330" cy="250" r="26" fill="#11161F" stroke="#E5642A" stroke-width="1.5"/><text x="330" y="255" text-anchor="middle">PLC</text></g>
+          <g class="node"><rect x="62" y="338" width="56" height="44" rx="4" fill="#11161F" stroke="#3A4654" stroke-width="1.5"/><text x="90" y="365" text-anchor="middle">RTU</text></g>
+          <g class="node"><rect x="302" y="338" width="56" height="44" rx="4" fill="#11161F" stroke="#3A4654" stroke-width="1.5"/><text x="330" y="365" text-anchor="middle">IED</text></g>
+          <g class="node n-pulse" style="animation-delay:1.4s"><circle cx="210" cy="410" r="26" fill="#11161F" stroke="#E5642A" stroke-width="1.5"/><text x="210" y="408" text-anchor="middle">FIELD</text><text x="210" y="420" text-anchor="middle" class="t-sm">BUS</text></g>
+        </g>
+        <!-- travelling signal pulse -->
+        <circle r="3.5" fill="#34C77B" class="sch-pulse">
+          <animateMotion dur="3.4s" repeatCount="indefinite" path="M210 60 V150 L90 250 V360 L210 410"/>
+        </circle>
+      </svg>
+      <div class="sch-label mono">FIG.01 — TYPICAL CONTROL TOPOLOGY</div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ STATS ============================ -->
+<section class="section--tight stats-band">
+  <div class="container">
+    <div class="stats-grid">
+      <div class="stat reveal"><div class="stat__num"><span data-count="14">0</span><span class="plus">+</span></div><div class="stat__label">Years in industrial automation</div></div>
+      <div class="stat reveal" data-d="1"><div class="stat__num"><span data-count="180">0</span><span class="plus">+</span></div><div class="stat__label">Systems commissioned</div></div>
+      <div class="stat reveal" data-d="2"><div class="stat__num"><span data-count="99.9" data-dec="1">0</span><span class="plus">%</span></div><div class="stat__label">Average uptime delivered</div></div>
+      <div class="stat reveal" data-d="3"><div class="stat__num"><span data-count="24">0</span><span class="plus">/7</span></div><div class="stat__label">Monitoring & support</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ SERVICES ============================ -->
+<section class="section" id="services" data-screen-label="Services overview">
+  <div class="container">
+    <div class="split-head">
+      <div class="section-head reveal">
+        <span class="eyebrow">Capabilities</span>
+        <h2 class="h-section">Four disciplines, one<br>integrated control layer.</h2>
+      </div>
+      <a href="services.html" class="tlink reveal" data-d="1">All services
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </div>
+    <div class="grid services-grid">
+      <article class="card reveal">
+        <div class="card__accent"></div>
+        <div class="card__num">01 / SCADA</div>
+        <svg class="card__icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2">
+          <rect x="5" y="8" width="38" height="26" rx="2"/><path d="M5 28l9-9 7 6 9-12 8 9" stroke-linecap="round" stroke-linejoin="round"/><path d="M18 40h12M24 34v6" stroke-linecap="round"/>
+        </svg>
+        <h3>SCADA Systems</h3>
+        <p>Supervisory control and data acquisition platforms with real-time visualisation, alarming, historian and redundant architectures for plant-wide oversight.</p>
+      </article>
+      <article class="card reveal" data-d="1">
+        <div class="card__accent"></div>
+        <div class="card__num">02 / PLC</div>
+        <svg class="card__icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2">
+          <rect x="10" y="6" width="28" height="36" rx="2"/><path d="M10 16h28M10 26h28" /><path d="M16 11h6M16 21h10M16 31h8" stroke-linecap="round"/><path d="M4 12v6M4 24v6M44 12v6M44 24v6" stroke-linecap="round"/>
+        </svg>
+        <h3>PLC Programming</h3>
+        <p>Robust logic for Siemens, Allen-Bradley, Schneider and more — structured to IEC 61131-3, with rigorous testing, version control and clear documentation.</p>
+      </article>
+      <article class="card reveal" data-d="2">
+        <div class="card__accent"></div>
+        <div class="card__num">03 / NETWORK</div>
+        <svg class="card__icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="24" cy="24" r="6"/><circle cx="8" cy="10" r="4"/><circle cx="40" cy="10" r="4"/><circle cx="8" cy="38" r="4"/><circle cx="40" cy="38" r="4"/><path d="M11 13l8 7M37 13l-8 7M11 35l8-7M37 35l-8-7"/>
+        </svg>
+        <h3>Industrial Networks</h3>
+        <p>Deterministic communication backbones — PROFINET, Modbus, EtherNet/IP, OPC UA — engineered for resilience, segmentation and cyber-hardened uptime.</p>
+      </article>
+      <article class="card reveal" data-d="3">
+        <div class="card__accent"></div>
+        <div class="card__num">04 / PROTECTION</div>
+        <svg class="card__icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M24 4l16 6v12c0 10-7 17-16 22-9-5-16-12-16-22V10l16-6z"/><path d="M18 23l5 5 9-11" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <h3>Protection Relays</h3>
+        <p>Integration and coordination of protection relays to IEC 61850 — setting, testing and commissioning that safeguards assets, personnel and the grid.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ INDUSTRIES ============================ -->
+<section class="section dark" id="industries" data-screen-label="Industries">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Sectors we serve</span>
+      <h2 class="h-section">Built for environments where<br>downtime isn't an option.</h2>
+    </div>
+    <ul class="industries">
+      <li class="ind reveal"><span class="ind__no mono">/01</span><span class="ind__name">Energy &amp; Utilities</span><span class="ind__desc">Generation, transmission &amp; distribution control and substation automation.</span></li>
+      <li class="ind reveal" data-d="1"><span class="ind__no mono">/02</span><span class="ind__name">Oil, Gas &amp; Chemical</span><span class="ind__desc">Process control, safety instrumented systems and hazardous-area compliance.</span></li>
+      <li class="ind reveal" data-d="2"><span class="ind__no mono">/03</span><span class="ind__name">Manufacturing</span><span class="ind__desc">Line automation, OEE monitoring and machine integration at scale.</span></li>
+      <li class="ind reveal" data-d="3"><span class="ind__no mono">/04</span><span class="ind__name">Water &amp; Wastewater</span><span class="ind__desc">Remote telemetry, pump-station control and regulatory reporting.</span></li>
+      <li class="ind reveal" data-d="4"><span class="ind__no mono">/05</span><span class="ind__name">Infrastructure</span><span class="ind__desc">Critical building, transport and public-utility control systems.</span></li>
+      <li class="ind reveal" data-d="5"><span class="ind__no mono">/06</span><span class="ind__name">Government &amp; Regulated</span><span class="ind__desc">Compliant, auditable automation for public &amp; strategic assets.</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============================ WHY MENZY ============================ -->
+<section class="section" id="why" data-screen-label="Why Menzy">
+  <div class="container why-wrap">
+    <div class="why-left reveal">
+      <span class="eyebrow">Why Menzy</span>
+      <h2 class="h-section">Engineering rigour,<br>vendor-independent.</h2>
+      <p class="lead">We are platform-agnostic problem solvers. Our value is the discipline behind the system — documentation you can audit, architectures that fail safe, and support that answers on the first ring.</p>
+      <a href="about.html" class="btn btn--ink">About the team
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </div>
+    <div class="why-list">
+      <div class="why-item reveal"><span class="why-item__k mono">01</span><div><h4>Standards-first delivery</h4><p>Every system is engineered to IEC, ISO and IEEE benchmarks — and documented to prove it.</p></div></div>
+      <div class="why-item reveal" data-d="1"><span class="why-item__k mono">02</span><div><h4>Vendor-neutral design</h4><p>We specify the right hardware for your plant, not the brand on our shelf.</p></div></div>
+      <div class="why-item reveal" data-d="2"><span class="why-item__k mono">03</span><div><h4>Fail-safe architectures</h4><p>Redundancy, segmentation and graceful degradation designed in from day one.</p></div></div>
+      <div class="why-item reveal" data-d="3"><span class="why-item__k mono">04</span><div><h4>Lifecycle support</h4><p>Commissioning is the start, not the finish — 24/7 monitoring and rapid response.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ PROCESS ============================ -->
+<section class="section dark bp-grid" id="process" data-screen-label="Process">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">How we work</span>
+      <h2 class="h-section">A disciplined path from<br>specification to support.</h2>
+    </div>
+    <ol class="process">
+      <li class="proc reveal"><span class="proc__k mono">Phase 01</span><h4>Assess &amp; specify</h4><p>Site survey, requirements capture and a functional design specification you sign off on.</p></li>
+      <li class="proc reveal" data-d="1"><span class="proc__k mono">Phase 02</span><h4>Design &amp; engineer</h4><p>Control philosophy, network topology, I/O schedules and protection coordination.</p></li>
+      <li class="proc reveal" data-d="2"><span class="proc__k mono">Phase 03</span><h4>Build &amp; test</h4><p>Programming, panel build and full factory acceptance testing before site.</p></li>
+      <li class="proc reveal" data-d="3"><span class="proc__k mono">Phase 04</span><h4>Commission</h4><p>Site acceptance testing, energisation and operator training with as-built docs.</p></li>
+      <li class="proc reveal" data-d="4"><span class="proc__k mono">Phase 05</span><h4>Maintain</h4><p>Monitoring, preventive maintenance and 24/7 response under SLA.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============================ FEATURED PROJECTS ============================ -->
+<section class="section" id="work" data-screen-label="Featured projects">
+  <div class="container">
+    <div class="split-head">
+      <div class="section-head reveal">
+        <span class="eyebrow">Selected work</span>
+        <h2 class="h-section">Projects in production.</h2>
+      </div>
+      <a href="projects.html" class="tlink reveal" data-d="1">All case studies
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </div>
+    <div class="grid proj-grid">
+      <a href="projects.html" class="proj reveal">
+        <div class="proj__img ph" data-ph="10 MW PV plant"></div>
+        <div class="proj__body">
+          <div class="proj__tags"><span class="tag">Energy</span><span class="tag">SCADA</span></div>
+          <h3>10 MW PV plant SCADA</h3>
+          <p>PV strings, inverters and MV devices integrated into one control and monitoring platform over Modbus TCP/IP and S7.</p>
+        </div>
+      </a>
+      <a href="projects.html" class="proj reveal" data-d="1">
+        <div class="proj__img ph" data-ph="Pharmaceutical lab"></div>
+        <div class="proj__body">
+          <div class="proj__tags"><span class="tag">Process</span><span class="tag">PCS 7</span></div>
+          <h3>Pharmaceutical &amp; lab automation</h3>
+          <p>PCS 7 process automation with temperature, humidity and pressure control and an automatic disinfestation system.</p>
+        </div>
+      </a>
+      <a href="projects.html" class="proj reveal" data-d="2">
+        <div class="proj__img ph" data-ph="Zinc factory process"></div>
+        <div class="proj__body">
+          <div class="proj__tags"><span class="tag">Process</span><span class="tag">TIA Portal</span></div>
+          <h3>Zinc factory process automation</h3>
+          <p>Full process automation of a zinc production facility, engineered and delivered with Siemens TIA Portal Professional.</p>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ STANDARDS ============================ -->
+<section class="section--tight standards" data-screen-label="Standards">
+  <div class="container">
+    <p class="mono std-title reveal">Engineered &amp; certified to international standards</p>
+    <div class="std-row reveal" data-d="1">
+      <span class="std">IEC 61131-3</span>
+      <span class="std">IEC 61850</span>
+      <span class="std">IEC 62443</span>
+      <span class="std">ISO 9001</span>
+      <span class="std">ISO 45001</span>
+      <span class="std">IEEE 1547</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ CTA ============================ -->
+<section class="cta-band" data-screen-label="CTA">
+  <div class="container cta-inner">
+    <div class="reveal">
+      <span class="eyebrow">Start a project</span>
+      <h2 class="h-section">Let's engineer your<br>next control system.</h2>
+    </div>
+    <div class="cta-actions reveal" data-d="1">
+      <p class="lead">Tell us about your plant, your constraints and your standards. We'll respond with a scoped approach — usually within two business days.</p>
+      <a href="contact.html" class="btn btn--primary">Request a Quote
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ============================ FOOTER ============================ -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col footer-about">
+        <a href="index.html" class="brand">
+          <svg viewBox="0 0 32 32" class="brand__mark" fill="none" aria-hidden="true">
+            <path d="M3 10V3h7M29 10V3h-7M3 22v7h7M29 22v7h-7" stroke="#fff" stroke-width="2" stroke-linecap="square"/>
+            <circle cx="16" cy="16" r="3.4" fill="#E5642A"/>
+            <path d="M16 6.5v3M16 22.5v3M6.5 16h3M22.5 16h3" stroke="#E5642A" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+          <span class="brand__name">MENZY<sup>SH.P.K</sup></span>
+        </a>
+        <p>Advanced industrial automation — SCADA, PLC, industrial networks and protection-relay integration, delivered to international standards.</p>
+        <div class="footer-status"><span class="status-dot"></span> Operations centre online</div>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <a href="services.html">SCADA Systems</a>
+        <a href="services.html">PLC Programming</a>
+        <a href="services.html">Industrial Networks</a>
+        <a href="services.html">Protection Relays</a>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+        <a href="careers.html">Careers</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <a href="mailto:info@menzyautomation.com">info@menzyautomation.com</a>
+        <a href="tel:+355">+355 · · · · ·</a>
+        <a href="contact.html">Tirana, Albania</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span data-year>2026</span> Menzy sh.p.k — All rights reserved</span>
+      <span>Reliability · Efficiency · Compliance</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/site.js"></script>
+</body>
+</html>
